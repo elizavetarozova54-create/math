@@ -1,7 +1,6 @@
 import turtle
 # ВОТ ТУТ МЫ ИМПОРТИРУЕМ ТВОЙ ФАЙЛ!
-from math_module import calculate_trig
-
+from friend_code import calculate_friend_cos
 # 1. Получаем математику из нашего файла
 sin_60, cos_60, sum_sq = calculate_trig(60)
 sin_45, cos_45, _ = calculate_trig(45)
@@ -40,5 +39,7 @@ t.goto(x, y)
 
 t.color("black")
 t.goto(0, 0)
-
+# Считаем косинус через функцию "товарища"
+friend_cos_60 = calculate_friend_cos(60)
+print(f"Косинус 60 градусов (от товарища) = {friend_cos_60:.2f}")
 turtle.done()
